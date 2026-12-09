@@ -1,0 +1,233 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/apple-touch-icon.png
+  Cache-Control: public, max-age=2592000
+
+/favicon-32.png
+  Cache-Control: public, max-age=2592000
+
+/favicon.svg
+  Cache-Control: public, max-age=2592000
+
+/foto.jpg
+  Cache-Control: public, max-age=2592000
+
+/mobbing-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/mobbing-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/mobbing-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/og.jpg
+  Cache-Control: public, max-age=2592000
+
+/yaniltma-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/yaniltma-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/yaniltma-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/yaniltma-video-poster.jpg
+  Cache-Control: public, max-age=2592000
+
+/yaniltma-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/mobbing-video-2.mp4
+  Cache-Control: public, max-age=2592000
+
+/mobbing-video-poster.jpg
+  Cache-Control: public, max-age=2592000
+
+/hakaret-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/hakaret-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/hakaret-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/hakaret-video-2.mp4
+  Cache-Control: public, max-age=2592000
+
+/hakaret-video-poster.jpg
+  Cache-Control: public, max-age=2592000
+
+/saglik-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/saglik-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/saglik-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/saglik-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/saglik-video-poster.jpg
+  Cache-Control: public, max-age=2592000
+
+/tehdit-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/tehdit-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/tehdit-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/tehdit-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/tehdit-video-poster.jpg
+  Cache-Control: public, max-age=2592000
+
+/maas-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/maas-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/maas-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/maas-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/maas-video-poster.jpg
+  Cache-Control: public, max-age=2592000
+
+/istifa-kidem-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/istifa-kidem-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/istifa-kidem-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/istifa-kidem-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/istifa-kidem-video-poster.jpg
+  Cache-Control: public, max-age=2592000
+
+/dijital-kod-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/dijital-kod-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/dijital-kod-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/dijital-kod-video-poster.jpg
+  Cache-Control: public, max-age=2592000
+
+/dijital-kod-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/ayipli-mal-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/ayipli-mal-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/ayipli-mal-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/ayipli-mal-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/ayipli-mal-video-poster.jpg
+  Cache-Control: public, max-age=2592000
+
+/cayma-hakki-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/cayma-hakki-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/cayma-hakki-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/cayma-hakki-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/cayma-hakki-video-poster.jpg
+  Cache-Control: public, max-age=2592000
+
+/fazla-mesai-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/fazla-mesai-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/fazla-mesai-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/fazla-mesai-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/fazla-mesai-video-poster.jpg
+  Cache-Control: public, max-age=2592000
+
+/kidem-tavani-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/kidem-tavani-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/kidem-tavani-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/kidem-tavani-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/kidem-tavani-video-poster.jpg
+  Cache-Control: public, max-age=2592000
+
+/yillik-izin-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/yillik-izin-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/yillik-izin-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/yillik-izin-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/yillik-izin-video-poster.jpg
+  Cache-Control: public, max-age=2592000
+
+/ihbar-tavan-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/ihbar-tavan-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/ihbar-tavan-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/ihbar-tavan-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/ihbar-tavan-video-poster.jpg
+  Cache-Control: public, max-age=2592000
