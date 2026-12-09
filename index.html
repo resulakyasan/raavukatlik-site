@@ -440,9 +440,12 @@ body:has(#waCard:not([hidden])) .igb{display:none}
           <p class="lead">Randevu ve bilgi talepleriniz için formu doldurabilirsiniz. Lütfen dosyanıza ilişkin ayrıntıları ve özel nitelikli kişisel verilerinizi bu formda paylaşmayınız.</p>
         </div>
       </div>
-      <form action='/tesekkurler' class='cform' method='POST' name='iletisim'>
-        <input type="hidden" name="form-name" value="iletisim">
-        <p class="hp"><label>Bu alanı boş bırakın <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <form action="https://api.web3forms.com/submit" class='cform' method='POST' name='iletisim'>
+        <input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY">
+        <input type="hidden" name="subject" value="raavukatlik.com – Yeni iletişim formu mesajı">
+        <input type="hidden" name="from_name" value="raavukatlik.com">
+        <input type="hidden" name="redirect" value="https://raavukatlik.com/tesekkurler">
+        <p class="hp"><label>Bu alanı boş bırakın <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></p>
         <div class="row">
           <label>Ad Soyad<input type="text" name="ad" required autocomplete="name" maxlength="100"></label>
           <label>Telefon<input type="tel" name="telefon" required autocomplete="tel" inputmode="tel" maxlength="20" placeholder="05xx xxx xx xx"></label>
@@ -521,5 +524,3 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList
 </script>
 </body>
 </html>
-<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="f86b8378-3c80-47d1-b7d1-c1c56b3c3f05" data-app-host="app.netlify.com" data-account-tier="personal"></script>
-<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="f86b8378-3c80-47d1-b7d1-c1c56b3c3f05" data-app-host="app.netlify.com" data-account-tier="personal"></script>

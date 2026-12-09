@@ -1,0 +1,14 @@
+# İşletim sistemi / editör dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Yerel araçlar
+.netlify/
+.wrangler/
+node_modules/
+*.zip
