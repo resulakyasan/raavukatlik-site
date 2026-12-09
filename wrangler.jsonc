@@ -2,6 +2,8 @@
 {
   "name": "raavukatlik-site",
   "compatibility_date": "2026-12-01",
+  // Deneme adresi: raavukatlik-site.r-akyasann.workers.dev
+  "workers_dev": true,
   "assets": {
     "directory": ".",
     // /sayfa -> sayfa.html (uzantısız URL'ler)
