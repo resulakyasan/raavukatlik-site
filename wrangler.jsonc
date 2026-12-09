@@ -1,0 +1,12 @@
+// Cloudflare Workers (statik site) ayarları – build adımı yok, dosyalar doğrudan yayınlanır.
+{
+  "name": "raavukatlik-site",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    // /sayfa -> sayfa.html (uzantısız URL'ler)
+    "html_handling": "auto-trailing-slash",
+    // Bulunamayan adreslerde 404.html gösterilir (404 koduyla)
+    "not_found_handling": "404-page"
+  }
+}
