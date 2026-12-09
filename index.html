@@ -522,5 +522,14 @@ t.addEventListener('click',function(){set(!n.classList.contains('open'));});
 n.querySelectorAll('.links a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){set(false);t.focus();}});})();
 </script>
+<script>
+/* İletişim formu: Web3Forms'a arka planda gönderir, başarılıysa /tesekkurler sayfasına yönlendirir.
+   JS çalışmazsa veya istek başarısız olursa form normal şekilde gönderilir. */
+(function(){var f=document.querySelector('form.cform');if(!f||!window.fetch||!window.FormData)return;
+f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button[type=submit]'),t=b.textContent;b.disabled=true;b.textContent='Gönderiliyor…';
+fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){return r.json();}).then(function(d){
+if(d&&d.success){location.href='/tesekkurler';}else{throw new Error((d&&d.message)||'Gönderilemedi');}
+}).catch(function(){b.disabled=false;b.textContent=t;HTMLFormElement.prototype.submit.call(f);});});})();
+</script>
 </body>
 </html>
