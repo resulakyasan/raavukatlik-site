@@ -231,3 +231,18 @@
 
 /ihbar-tavan-video-poster.jpg
   Cache-Control: public, max-age=2592000
+
+/ise-iade-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/ise-iade-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/ise-iade-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/ise-iade-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/ise-iade-video-poster.jpg
+  Cache-Control: public, max-age=2592000
