@@ -246,3 +246,21 @@
 
 /ise-iade-video-poster.jpg
   Cache-Control: public, max-age=2592000
+
+/issizlik-maasi-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/issizlik-maasi-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/issizlik-maasi-kodlar.webp
+  Cache-Control: public, max-age=2592000
+
+/issizlik-maasi-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/issizlik-maasi-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/issizlik-maasi-video-poster.jpg
+  Cache-Control: public, max-age=2592000
