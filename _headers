@@ -264,3 +264,27 @@
 
 /issizlik-maasi-video-poster.jpg
   Cache-Control: public, max-age=2592000
+
+/ikale-ve-ibraname-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/ikale-ve-ibraname-makul-yarar.webp
+  Cache-Control: public, max-age=2592000
+
+/ikale-ve-ibraname-ibra-sartlari.webp
+  Cache-Control: public, max-age=2592000
+
+/ikale-ve-ibraname-fark.webp
+  Cache-Control: public, max-age=2592000
+
+/ikale-ve-ibraname-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/ikale-ve-ibraname-og.jpg
+  Cache-Control: public, max-age=2592000
+
+/ikale-ve-ibraname-video.mp4
+  Cache-Control: public, max-age=2592000
+
+/ikale-ve-ibraname-video-poster.jpg
+  Cache-Control: public, max-age=2592000
