@@ -18,7 +18,7 @@ Kullanıcı Türkçe konuşur; yanıtlar Türkçe ve sade olmalı (teknik teriml
 - Her sayfa kökte tek bir `.html` dosyası; bağlantılar uzantısız (`/is-hukuku`). CSS ve JS sayfa içinde (inline).
 - Makale sayfaları ortak bir şablon izler (ör. `ihbar-tazminati-tavani.html`): yeni makalede en yakın mevcut makaleyi kopyalayıp düzenle.
 - Makale görselleri: `<konu>-kapak.webp`, `<konu>-adimlar.webp`, `<konu>-og.jpg`, `<konu>-video.mp4`, `<konu>-video-poster.jpg`.
-- Yeni makale eklerken güncelle: `makaleler.html` (liste), `sitemap.xml`, `_headers` (yeni görsel/videolar için Cache-Control bloğu), gerekirse ilgili alan sayfası (ör. `is-hukuku.html`).
+- Yeni makale eklerken güncelle: `makaleler.html` (liste), `sitemap.xml` (`_headers` görsel/videoları `/*.webp` gibi genel kurallarla kapsıyor; dosya başına kural ekleme, Cloudflare en fazla 100 kural kabul ediyor), gerekirse ilgili alan sayfası (ör. `is-hukuku.html`).
 - Hesaplama araçları: `kidem-tazminati-hesaplama.html`, `fazla-mesai-hesaplama.html`, `arac-mahrumiyet-bedeli-hesaplama.html` (form.calc, JS ile; yıllık tavan/oranlar güncellenecekse bu dosyalarda).
 - İletişim formu `index.html` → Web3Forms (`access_key` gizli alan); başarıda JS ile `/tesekkurler`'e yönlenir. KVKK metni: `kvkk-aydinlatma-metni.html`.
 - `wrangler.jsonc` (uzantısız URL + 404.html), `.assetsignore` (yayınlanmayan dosyalar), `_headers` – silme.
