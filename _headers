@@ -288,3 +288,18 @@
 
 /ikale-ve-ibraname-video-poster.jpg
   Cache-Control: public, max-age=2592000
+
+/evden-calisirken-is-kazasi-kapak.webp
+  Cache-Control: public, max-age=2592000
+
+/evden-calisirken-is-kazasi-is-baglantisi.webp
+  Cache-Control: public, max-age=2592000
+
+/evden-calisirken-is-kazasi-ornekler.webp
+  Cache-Control: public, max-age=2592000
+
+/evden-calisirken-is-kazasi-adimlar.webp
+  Cache-Control: public, max-age=2592000
+
+/evden-calisirken-is-kazasi-og.jpg
+  Cache-Control: public, max-age=2592000
